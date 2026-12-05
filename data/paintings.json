@@ -1,8 +1,33 @@
 {
   "paintings": [
     {
-      "title": "Twilight Bloom",
+      "title": "Deep in the Green",
       "status": "available",
+      "price": "450",
+      "size": "102cm x 76cm",
+      "medium": "Acrylic on double-thick canvas",
+      "frame": "Meranti timber, ready to hang",
+      "finish": "Protective UV satin glaze",
+      "delivery": "Free within the Redcliffe Peninsula",
+      "image": "abby-rose-studio-original-artwork-australian-botanical-in-the-green-1.jpg",
+      "detailImages": [
+        "abby-rose-studio-original-artwork-australian-botanical-in-the-green-2.jpg",
+        "abby-rose-studio-original-artwork-australian-botanical-in-the-green-3.jpg"
+      ],
+      "palette": [
+        "#2f372e",
+        "#cd8d97",
+        "#eedec6",
+        "#7a826a",
+        "#736156"
+      ],
+      "description": "Layered with rich greens, delicate gum flowers and native foliage. Organic and atmospheric, this piece captures the feeling of being surrounded by Australian greenery.",
+      "feeling": "Feel the depth and serenity",
+      "dateAdded": "2026-12-05"
+    },
+    {
+      "title": "Twilight Bloom",
+      "status": "collected",
       "price": "$899",
       "size": "120cm x 90cm",
       "medium": "Acrylic on double-thick canvas",
@@ -121,7 +146,7 @@
     },
     {
       "title": "Flora Haze",
-      "status": "available",
+      "status": "collected",
       "price": "$350",
       "size": "61cm x 76cm",
       "medium": "Acrylic on double-thick canvas",
