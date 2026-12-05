@@ -3,7 +3,7 @@
     {
       "title": "Deep in the Green",
       "status": "available",
-      "price": "450",
+      "price": "$450",
       "size": "102cm x 76cm",
       "medium": "Acrylic on double-thick canvas",
       "frame": "Meranti timber, ready to hang",
@@ -14,140 +14,15 @@
         "abby-rose-studio-original-artwork-australian-botanical-in-the-green-2.jpg",
         "abby-rose-studio-original-artwork-australian-botanical-in-the-green-3.jpg"
       ],
-      "palette": [
-        "#2f372e",
-        "#cd8d97",
-        "#eedec6",
-        "#7a826a",
-        "#736156"
-      ],
+      "palette": ["#2f372e", "#cd8d97", "#eedec6", "#7a826a", "#736156"],
       "description": "Layered with rich greens, delicate gum flowers and native foliage. Organic and atmospheric, this piece captures the feeling of being surrounded by Australian greenery.",
       "feeling": "Feel the depth and serenity",
       "dateAdded": "2026-12-05"
     },
     {
-      "title": "Twilight Bloom",
-      "status": "collected",
-      "price": "$899",
-      "size": "120cm x 90cm",
-      "medium": "Acrylic on double-thick canvas",
-      "frame": "Meranti timber, ready to hang",
-      "finish": "Protective UV satin glaze",
-      "delivery": "Free within the Redcliffe Peninsula",
-      "image": "twilight-bloom.jpg",
-      "detailImages": [
-        "twilight-bloom-2.jpg",
-        "twilight-bloom-3.jpg",
-        "twilight-bloom-4.jpg"
-      ],
-      "palette": [
-        "#0d2f3d",
-        "#1c5567",
-        "#6b9b9a",
-        "#f2ecd8",
-        "#1e2f5c"
-      ],
-      "description": "As the light softens and the day begins to fade, Twilight Bloom captures the quiet beauty of Australia's native flora in the golden moments before dusk. Gentle layers of colour, atmospheric depth and delicate botanical forms create a sense of warmth and stillness, inviting the viewer to pause and reflect.",
-      "feeling": "",
-      "dateAdded": "2026-05-01"
-    },
-    {
-      "title": "After Rain",
-      "status": "collected",
-      "price": "",
-      "size": "120cm x 90cm",
-      "medium": "Acrylic on double-thick canvas",
-      "frame": "Tasmanian oak timber, ready to hang",
-      "finish": "Protective UV satin glaze",
-      "image": "after-rain.jpg",
-      "detailImages": [
-        "after-rain-2.jpg",
-        "after-rain-3.jpg",
-        "after-rain-4.jpg"
-      ],
-      "palette": [
-        "#4d5c4f",
-        "#77866c",
-        "#e4d9c9",
-        "#e08c96",
-        "#c9bcd4"
-      ],
-      "description": "As the rain clears and the landscape begins to breathe again, After Rain captures the quiet renewal of Australia's native flora. Soft layers of colour, gentle movement and atmospheric depth evoke the freshness that lingers after a shower, inviting a sense of calm and reflection.",
-      "feeling": "",
-      "dateAdded": "2025-09-01"
-    },
-    {
-      "title": "Golden Hour",
-      "status": "collected",
-      "price": "",
-      "size": "100cm x 70cm",
-      "medium": "Acrylic on double-thick canvas",
-      "frame": "Meranti timber, ready to hang",
-      "finish": "Protective satin glaze",
-      "image": "golden-hour.jpg",
-      "detailImages": [
-        "golden-hour-2.jpg",
-        "golden-hour-3.jpg",
-        "golden-hour-4.jpg"
-      ],
-      "palette": [
-        "#c9c9a8",
-        "#6f7a55",
-        "#c4674a",
-        "#eaa87f",
-        "#f0e6d2"
-      ],
-      "description": "As the afternoon light turns warm and golden, Golden Hour celebrates Australia's native flora bathed in the final glow of the day. Layered colour, soft light and delicate botanical forms create a feeling of warmth and quiet beauty, capturing the fleeting magic of the landscape before sunset.",
-      "feeling": "",
-      "dateAdded": "2025-11-01"
-    },
-    {
-      "title": "Whispering Natives",
-      "status": "collected",
-      "price": "",
-      "size": "100cm x 70cm",
-      "medium": "Acrylic on double-thick canvas",
-      "frame": "Meranti timber, ready to hang",
-      "finish": "Protective satin glaze",
-      "image": "whispering-natives.jpg",
-      "detailImages": [
-        "whispering-natives-2.jpg",
-        "whispering-natives-3.jpg"
-      ],
-      "palette": [
-        "#f0e4d8",
-        "#d4788f",
-        "#8b9273",
-        "#5c6444",
-        "#c9a08f"
-      ],
-      "description": "As a gentle breeze moves through the bush, Whispering Natives captures the quiet rhythm and understated beauty of Australia's native flora. Layered colour, soft texture and atmospheric depth create a sense of movement and stillness, inviting the viewer to slow down and connect with nature.",
-      "feeling": "",
-      "dateAdded": "2025-10-01"
-    },
-    {
-      "title": "Golden Summer Fields",
-      "status": "coming-soon",
-      "price": "",
-      "size": "100cm x 70cm",
-      "medium": "Acrylic on canvas",
-      "image": "",
-      "detailImages": [],
-      "palette": [
-        "#a7b57e",
-        "#dfe0c4",
-        "#fbf5e2",
-        "#f0e0c0",
-        "#c99a68"
-      ],
-      "description": "Mossy greens and warm browns, built the same layered way as Twilight Bloom — dark to light, until it glows.",
-      "feeling": "",
-      "dateAdded": "2026-06-15"
-    },
-    {
       "title": "Flora Haze",
       "status": "collected",
-      "price": "$350",
+      "price": "",
       "size": "61cm x 76cm",
       "medium": "Acrylic on double-thick canvas",
       "frame": "Meranti timber, ready to hang",
@@ -161,16 +36,105 @@
         "abby-rose-studio-original-artwork-australian-botanical-flora-haze-2.jpg",
         "abby-rose-studio-original-artwork-australian-botanical-flora-haze-3.jpg"
       ],
-      "palette": [
-        "#cfe0a6",
-        "#f4f0d4",
-        "#cddcc2",
-        "#e3a077",
-        "#9c4c3b"
-      ],
+      "palette": ["#cfe0a6", "#f4f0d4", "#cddcc2", "#e3a077", "#9c4c3b"],
       "description": "Flora Haze is inspired by Australia's native flora and the soft, muted colours of the landscape. Built through layered colour and tonal depth, delicate botanicals emerge from a gentle haze, creating a calm, atmospheric composition.",
       "feeling": "The stillness of low light through leaves.",
       "dateAdded": "2026-07-25"
+    },
+    {
+      "title": "Golden Summer Fields",
+      "status": "coming-soon",
+      "price": "",
+      "size": "100cm x 70cm",
+      "medium": "Acrylic on canvas",
+      "frame": "",
+      "finish": "",
+      "delivery": "",
+      "image": "",
+      "detailImages": [],
+      "palette": ["#a7b57e", "#dfe0c4", "#fbf5e2", "#f0e0c0", "#c99a68"],
+      "description": "Mossy greens and warm browns, built the same layered way as Twilight Bloom — dark to light, until it glows.",
+      "feeling": "",
+      "dateAdded": "2026-06-15"
+    },
+    {
+      "title": "Twilight Bloom",
+      "status": "collected",
+      "price": "",
+      "size": "120cm x 90cm",
+      "medium": "Acrylic on double-thick canvas",
+      "frame": "Meranti timber, ready to hang",
+      "finish": "Protective UV satin glaze",
+      "delivery": "Free within the Redcliffe Peninsula",
+      "image": "twilight-bloom.jpg",
+      "detailImages": [
+        "twilight-bloom-2.jpg",
+        "twilight-bloom-3.jpg",
+        "twilight-bloom-4.jpg"
+      ],
+      "palette": ["#0d2f3d", "#1c5567", "#6b9b9a", "#f2ecd8", "#1e2f5c"],
+      "description": "As the light softens and the day begins to fade, Twilight Bloom captures the quiet beauty of Australia's native flora in the golden moments before dusk. Gentle layers of colour, atmospheric depth and delicate botanical forms create a sense of warmth and stillness, inviting the viewer to pause and reflect.",
+      "feeling": "",
+      "dateAdded": "2026-05-01"
+    },
+    {
+      "title": "Golden Hour",
+      "status": "collected",
+      "price": "",
+      "size": "100cm x 70cm",
+      "medium": "Acrylic on double-thick canvas",
+      "frame": "Meranti timber, ready to hang",
+      "finish": "Protective satin glaze",
+      "delivery": "",
+      "image": "golden-hour.jpg",
+      "detailImages": [
+        "golden-hour-2.jpg",
+        "golden-hour-3.jpg",
+        "golden-hour-4.jpg"
+      ],
+      "palette": ["#c9c9a8", "#6f7a55", "#c4674a", "#eaa87f", "#f0e6d2"],
+      "description": "As the afternoon light turns warm and golden, Golden Hour celebrates Australia's native flora bathed in the final glow of the day. Layered colour, soft light and delicate botanical forms create a feeling of warmth and quiet beauty, capturing the fleeting magic of the landscape before sunset.",
+      "feeling": "",
+      "dateAdded": "2025-11-01"
+    },
+    {
+      "title": "Whispering Natives",
+      "status": "collected",
+      "price": "",
+      "size": "100cm x 70cm",
+      "medium": "Acrylic on double-thick canvas",
+      "frame": "Meranti timber, ready to hang",
+      "finish": "Protective satin glaze",
+      "delivery": "",
+      "image": "whispering-natives.jpg",
+      "detailImages": [
+        "whispering-natives-2.jpg",
+        "whispering-natives-3.jpg"
+      ],
+      "palette": ["#f0e4d8", "#d4788f", "#8b9273", "#5c6444", "#c9a08f"],
+      "description": "As a gentle breeze moves through the bush, Whispering Natives captures the quiet rhythm and understated beauty of Australia's native flora. Layered colour, soft texture and atmospheric depth create a sense of movement and stillness, inviting the viewer to slow down and connect with nature.",
+      "feeling": "",
+      "dateAdded": "2025-10-01"
+    },
+    {
+      "title": "After Rain",
+      "status": "collected",
+      "price": "",
+      "size": "120cm x 90cm",
+      "medium": "Acrylic on double-thick canvas",
+      "frame": "Tasmanian oak timber, ready to hang",
+      "finish": "Protective UV satin glaze",
+      "delivery": "",
+      "image": "after-rain.jpg",
+      "detailImages": [
+        "after-rain-2.jpg",
+        "after-rain-3.jpg",
+        "after-rain-4.jpg"
+      ],
+      "palette": ["#4d5c4f", "#77866c", "#e4d9c9", "#e08c96", "#c9bcd4"],
+      "description": "As the rain clears and the landscape begins to breathe again, After Rain captures the quiet renewal of Australia's native flora. Soft layers of colour, gentle movement and atmospheric depth evoke the freshness that lingers after a shower, inviting a sense of calm and reflection.",
+      "feeling": "",
+      "dateAdded": "2025-09-01"
     }
   ]
 }
